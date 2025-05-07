@@ -1,1 +1,1 @@
-Welcome to the D.I.V.I.D.E. wiki!
+Welcome to the D.I.V.I.D.E. 
