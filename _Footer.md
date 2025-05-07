@@ -1,0 +1,1 @@
+This site is only and only allowed to view by D.I.V.I.D.E researchers and high ranking officers anyone else should refrain from reading or watching anything on this site because you will be exterminated.
